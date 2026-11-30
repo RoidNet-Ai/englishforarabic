@@ -65,7 +65,7 @@ class Pack {
   final List<Gq> quiz;
 }
 
-const packs = [english, exam, placement];
+const packs = [english, exam, placement, scripts];
 
 const english = Pack(
   'eng',
@@ -808,7 +808,7 @@ const exam = Pack(
   'Original questions, own knowledge, spot-check. Not an official exam.',
   [
     Letter(
-      '1',
+      'Read the task|اقرأ المطلوب',
       '',
       'Read the task twice. Underline what you must do (compare, explain, give two reasons) and how long the answer should be.',
       'اقرأ المطلوب مرتين. ضع خطاً تحت ما عليك فعله (قارن أو اشرح أو اذكر سببين) وطول الإجابة.',
@@ -817,7 +817,7 @@ const exam = Pack(
       'Read the task',
     ),
     Letter(
-      '2',
+      'Plan first|خطط أولاً',
       '',
       'Plan in one minute: three points, one example each. A short plan stops you wandering off the topic.',
       'خطط في دقيقة: ثلاث نقاط ومثال لكل نقطة. الخطة القصيرة تمنعك من الخروج عن الموضوع.',
@@ -826,34 +826,34 @@ const exam = Pack(
       'Plan',
     ),
     Letter(
-      '3',
+      'Use linkers|استخدم أدوات الربط',
       '',
       'Use linkers to guide the reader: firstly, however, in addition, as a result, on the other hand.',
-      'استخدم أدوات الربط لتوجيه القارئ: firstly وhowever وin addition وas a result وon the other hand.',
+      'استخدم أدوات الربط لتوجيه القارئ: \u2066firstly\u2069 و\u2066however\u2069 و\u2066in addition\u2069 و\u2066as a result\u2069 و\u2066on the other hand.\u2069',
       'However, as a result',
       'لكن، نتيجة لذلك',
       'Linkers',
     ),
     Letter(
-      '4',
+      'Show range|أظهر التنوع',
       '',
       'Show range: mix simple and complex sentences and use a few precise words instead of repeating "good" and "bad".',
-      'أظهر تنوعاً: امزج الجمل البسيطة والمركبة واستخدم كلمات دقيقة بدل تكرار good وbad.',
+      'أظهر تنوعاً: امزج الجمل البسيطة والمركبة واستخدم كلمات دقيقة بدل تكرار \u2066good\u2069 و\u2066bad.\u2069',
       'beneficial, harmful',
       'مفيد، ضار',
       'Range',
     ),
     Letter(
-      '5',
+      'Speaking|المحادثة',
       '',
       'Speak in full sentences, and give a reason with "because". If you forget a word, explain it: "the thing you use to..."',
-      'تكلم بجمل كاملة وأعطِ سبباً بـ because. إن نسيت كلمة فاشرحها: "the thing you use to..."',
+      'تكلم بجمل كاملة وأعطِ سبباً بـ \u2066because.\u2069 إن نسيت كلمة فاشرحها: \u2066"the thing you use to..."\u2069',
       'the thing you use to cut paper',
       'الشيء الذي تستخدمه لقص الورق',
       'Speaking',
     ),
     Letter(
-      '6',
+      'Listening|الاستماع',
       '',
       'In listening, read the questions first, predict the kind of answer (a number, a place, a reason), then listen for it.',
       'في الاستماع اقرأ الأسئلة أولاً وتوقع نوع الإجابة (رقم أو مكان أو سبب) ثم استمع لها.',
@@ -862,7 +862,7 @@ const exam = Pack(
       'Listening',
     ),
     Letter(
-      '7',
+      'Reading|القراءة',
       '',
       'In reading, skim for the main idea, then scan for details. Do not stop on every unknown word: guess from context.',
       'في القراءة اقرأ سريعاً للفكرة العامة ثم ابحث عن التفاصيل. لا تتوقف عند كل كلمة مجهولة: خمّن من السياق.',
@@ -871,10 +871,10 @@ const exam = Pack(
       'Reading',
     ),
     Letter(
-      '8',
+      'Check your work|راجع عملك',
       '',
       'Keep five minutes to check: spelling, verb endings (-s, -ed), articles and punctuation. Fix the errors you often make.',
-      'احتفظ بخمس دقائق للمراجعة: الإملاء ونهايات الأفعال (-s و-ed) وأدوات التعريف وعلامات الترقيم. أصلح أخطاءك المعتادة.',
+      'احتفظ بخمس دقائق للمراجعة: الإملاء ونهايات الأفعال (-s و-\u2066ed\u2069) وأدوات التعريف وعلامات الترقيم. أصلح أخطاءك المعتادة.',
       'Check -s and articles',
       'راجع -s وأدوات التعريف',
       'Check',
@@ -892,10 +892,10 @@ const exam = Pack(
         'Own knowledge, spot-check against a published English grammar.',
       ],
       [
-        'الصفرية: حقائق. If + مضارع، مضارع: "If you heat ice, it melts."',
-        'الأولى: مستقبل واقعي. If + مضارع، will + فعل: "If it rains, we will stay home."',
-        'الثانية: حاضر غير واقعي. If + ماضٍ، would + فعل: "If I had more time, I would travel."',
-        'الثالثة: ماضٍ غير واقعي. If + ماضٍ تام، would have + التصريف الثالث: "If I had studied, I would have passed."',
+        'الصفرية: حقائق. \u2066If\u2069 + مضارع، مضارع: \u2066"If you heat ice, it melts."\u2069',
+        'الأولى: مستقبل واقعي. \u2066If\u2069 + مضارع، \u2066will\u2069 + فعل: \u2066"If it rains, we will stay home."\u2069',
+        'الثانية: حاضر غير واقعي. \u2066If\u2069 + ماضٍ، \u2066would\u2069 + فعل: \u2066"If I had more time, I would travel."\u2069',
+        'الثالثة: ماضٍ غير واقعي. \u2066If\u2069 + ماضٍ تام، \u2066would have\u2069 + التصريف الثالث: \u2066"If I had studied, I would have passed."\u2069',
         'معرفة المؤلف: تحقق من كتاب قواعد منشور.',
       ],
       [
@@ -921,10 +921,10 @@ const exam = Pack(
         'Add "by" only if the doer matters.',
       ],
       [
-        'الصيغة: be + التصريف الثالث. "The report was written by the team."',
-        'استخدمه حين يكون الفاعل مجهولاً أو غير مهم: "The window was broken."',
-        'أزمنة أخرى: is made وwas made وhas been made وwill be made وcan be made.',
-        'أضف by فقط إذا كان الفاعل مهماً.',
+        'الصيغة: \u2066be\u2069 + التصريف الثالث. \u2066"The report was written by the team."\u2069',
+        'استخدمه حين يكون الفاعل مجهولاً أو غير مهم: \u2066"The window was broken."\u2069',
+        'أزمنة أخرى: \u2066is made\u2069 و\u2066was made\u2069 و\u2066has been made\u2069 و\u2066will be made\u2069 و\u2066can be made.\u2069',
+        'أضف \u2066by\u2069 فقط إذا كان الفاعل مهماً.',
       ],
       [
         [
@@ -949,10 +949,10 @@ const exam = Pack(
         'Reporting verbs: say, tell (someone), ask, suggest, advise, warn.',
       ],
       [
-        'التراجع الزمني: المضارع يصبح ماضياً. "I am tired" تصبح: She said she was tired.',
-        'تتغير كلمات الزمن: now إلى then وtomorrow إلى the next day وhere إلى there.',
-        'الأسئلة: دون ترتيب السؤال. "Where do you live?" تصبح: He asked where I lived.',
-        'أفعال النقل: say وtell وask وsuggest وadvise وwarn.',
+        'التراجع الزمني: المضارع يصبح ماضياً. \u2066"I am tired"\u2069 تصبح: \u2066She said she was tired.\u2069',
+        'تتغير كلمات الزمن: \u2066now\u2069 إلى \u2066then\u2069 و\u2066tomorrow\u2069 إلى \u2066the next day\u2069 و\u2066here\u2069 إلى \u2066there.\u2069',
+        'الأسئلة: دون ترتيب السؤال. \u2066"Where do you live?"\u2069 تصبح: \u2066He asked where I lived.\u2069',
+        'أفعال النقل: \u2066say\u2069 و\u2066tell\u2069 و\u2066ask\u2069 و\u2066suggest\u2069 و\u2066advise\u2069 و\u2066warn.\u2069',
       ],
       [
         ['She said she was busy.', 'قالت إنها مشغولة.', 'Backshift'],
@@ -969,10 +969,10 @@ const exam = Pack(
         'You can drop who/which/that when it is the object: "The book (that) I read was good."',
       ],
       [
-        'who للأشخاص وwhich للأشياء وthat للاثنين (التحديدية) وwhose للملكية.',
-        'الجمل التحديدية بلا فواصل: "The man who called is my uncle."',
-        'غير التحديدية تضيف معلومة بفواصل: "My uncle, who lives in Rome, is a chef."',
-        'يمكن حذف who وwhich وthat حين تكون مفعولاً: "The book (that) I read was good."',
+        '\u2066who\u2069 للأشخاص و\u2066which\u2069 للأشياء و\u2066that\u2069 للاثنين (التحديدية) و\u2066whose\u2069 للملكية.',
+        'الجمل التحديدية بلا فواصل: \u2066"The man who called is my uncle."\u2069',
+        'غير التحديدية تضيف معلومة بفواصل: \u2066"My uncle, who lives in Rome, is a chef."\u2069',
+        'يمكن حذف \u2066who\u2069 و\u2066which\u2069 و\u2066that\u2069 حين تكون مفعولاً: \u2066"The book (that) I read was good."\u2069',
       ],
       [
         [
@@ -997,9 +997,9 @@ const exam = Pack(
         'Do not overuse linkers: one per idea is enough.',
       ],
       [
-        'التباين: however وalthough وdespite وon the other hand. "Although it was late, we went."',
-        'الإضافة: also وin addition وmoreover. السبب والنتيجة: because وsince وso وtherefore وas a result.',
-        'بعد despite اسم أو -ing: "Despite the rain, we played." وليس "despite of".',
+        'التباين: \u2066however\u2069 و\u2066although\u2069 و\u2066despite\u2069 و\u2066on the other hand.\u2069 \u2066"Although it was late, we went."\u2069',
+        'الإضافة: \u2066also\u2069 و\u2066in addition\u2069 و\u2066moreover.\u2069 السبب والنتيجة: \u2066because\u2069 و\u2066since\u2069 و\u2066so\u2069 و\u2066therefore\u2069 و\u2066as a result.\u2069',
+        'بعد \u2066despite\u2069 اسم أو -\u2066ing\u2069: \u2066"Despite the rain, we played."\u2069 وليس \u2066"despite of"\u2069.',
         'لا تُكثر من أدوات الربط: يكفي واحدة لكل فكرة.',
       ],
       [
@@ -1017,10 +1017,10 @@ const exam = Pack(
         'Ability in the past: could (general), was able to (one occasion).',
       ],
       [
-        'اليقين الآن: must be وcan\'t be وmight be. "He must be tired."',
-        'عن الماضي: must have وcan\'t have وmight have + التصريف الثالث. "She must have left."',
-        'الندم والانتقاد: should have + التصريف الثالث. "I should have called."',
-        'القدرة في الماضي: could (عامة) وwas able to (مرة واحدة).',
+        'اليقين الآن: \u2066must be\u2069 و\u2066can\'t be\u2069 و\u2066might be.\u2069 \u2066"He must be tired."\u2069',
+        'عن الماضي: \u2066must have\u2069 و\u2066can\'t have\u2069 و\u2066might have\u2069 + التصريف الثالث. \u2066"She must have left."\u2069',
+        'الندم والانتقاد: \u2066should have\u2069 + التصريف الثالث. \u2066"I should have called."\u2069',
+        'القدرة في الماضي: \u2066could\u2069 (عامة) و\u2066was able to\u2069 (مرة واحدة).',
       ],
       [
         ['He can\'t have forgotten.', 'لا يمكن أن يكون نسي.', 'Past deduction'],
@@ -1199,7 +1199,7 @@ const exam = Pack(
       ['had', 'have', 'will have', 'would have'],
       0,
       'Second conditional: if + past simple.',
-      'الشرطية الثانية: if + ماضٍ بسيط.',
+      'الشرطية الثانية: \u2066if\u2069 + ماضٍ بسيط.',
     ),
     Gq(
       'If it ___ tomorrow, we will cancel the picnic.',
@@ -1207,7 +1207,7 @@ const exam = Pack(
       ['would rain', 'rains', 'will rain', 'rained'],
       1,
       'First conditional: if + present.',
-      'الأولى: if + مضارع.',
+      'الأولى: \u2066if\u2069 + مضارع.',
     ),
     Gq(
       'If she ___ harder, she would have passed.',
@@ -1255,7 +1255,7 @@ const exam = Pack(
       ['who', 'which', 'whom his', 'whose'],
       3,
       'Whose shows possession.',
-      'whose للملكية.',
+      '\u2066whose\u2069 للملكية.',
     ),
     Gq(
       'This is the book ___ I told you about.',
@@ -1263,7 +1263,7 @@ const exam = Pack(
       ['that', 'who', 'whose', 'what'],
       0,
       'That or which for things.',
-      'that أو which للأشياء.',
+      '\u2066that\u2069 أو \u2066which\u2069 للأشياء.',
     ),
     Gq(
       '___ the rain, we played football.',
@@ -1271,7 +1271,7 @@ const exam = Pack(
       ['Because', 'Despite', 'Although', 'However'],
       1,
       'Despite + noun.',
-      'despite + اسم.',
+      '\u2066despite\u2069 + اسم.',
     ),
     Gq(
       '___ it was late, we kept working.',
@@ -1279,7 +1279,7 @@ const exam = Pack(
       ['Therefore', 'Moreover', 'Although', 'Despite'],
       2,
       'Although + clause.',
-      'although + جملة.',
+      '\u2066although\u2069 + جملة.',
     ),
     Gq(
       'He ___ be at home. His car is outside.',
@@ -1287,7 +1287,7 @@ const exam = Pack(
       ['can\'t', 'shouldn\'t have', 'needn\'t', 'must'],
       3,
       'Deduction: must be.',
-      'استنتاج: must be.',
+      'استنتاج: \u2066must be.\u2069',
     ),
     Gq(
       'She ___ left already. Her bag is gone.',
@@ -1303,7 +1303,7 @@ const exam = Pack(
       ['will have', 'should have', 'must', 'can'],
       1,
       'Criticism: should have.',
-      'انتقاد: should have.',
+      'انتقاد: \u2066should have.\u2069',
     ),
     Gq(
       'Choose the best linker: Prices rose. ___, fewer people bought.',
@@ -1319,7 +1319,7 @@ const exam = Pack(
       ['careless', 'distant', 'broken', 'beneficial'],
       3,
       'Beneficial means good for.',
-      'beneficial تعني مفيد.',
+      '\u2066beneficial\u2069 تعني مفيد.',
     ),
     Gq(
       'Which word means a chance to do something good?',
@@ -1339,7 +1339,7 @@ const exam = Pack(
     ),
     Gq(
       'Which sentence is correct? (suggest)',
-      'أي جملة صحيحة؟ (suggest)',
+      'أي جملة صحيحة؟ (\u2066suggest\u2069)',
       [
         'She suggested me to go to the park.',
         'She suggested that going the park.',
@@ -1352,7 +1352,7 @@ const exam = Pack(
     ),
     Gq(
       'Which sentence is correct? (look forward to)',
-      'أي جملة صحيحة؟ (look forward to)',
+      'أي جملة صحيحة؟ (\u2066look forward to\u2069)',
       [
         'I am looking forward to hear from you.',
         'I look forward hearing from you.',
@@ -1400,7 +1400,7 @@ const exam = Pack(
       ],
       2,
       'Do not use but after although.',
-      'لا تستخدم but بعد although.',
+      'لا تستخدم \u2066but\u2069 بعد \u2066although.\u2069',
     ),
     Gq(
       'Which phrase starts a final summary?',
@@ -1413,6 +1413,557 @@ const exam = Pack(
   ],
 );
 
+const scripts = Pack(
+  'engs',
+  'Speaking scripts',
+  'نصوص المحادثة',
+  'Original scripts, own knowledge, spot-check.',
+  [
+    Letter(
+      'Open with a greeting|ابدأ بتحية',
+      '',
+      'Start every conversation with a greeting and a name: "Hello, my name is Ali." It sets a friendly tone.',
+      'ابدأ كل حديث بتحية واسم: \u2066"Hello, my name is Ali."\u2069 فهذا يعطي جواً ودياً.',
+      'Hello, I am Ali.',
+      'مرحباً، أنا علي.',
+      'Hello, I am Ali.',
+    ),
+    Letter(
+      'Use polite words|كلمات مهذبة',
+      '',
+      'Add please, thank you and sorry. "Could you ...?" is softer than "Give me ...".',
+      'أضف \u2066please\u2069 و\u2066thank you\u2069 و\u2066sorry.\u2069 وعبارة \u2066"Could you ...?"\u2069 ألطف من \u2066"Give me ..."\u2069.',
+      'Could you help me?',
+      'هل يمكنك مساعدتي؟',
+      'Could you help me?',
+    ),
+    Letter(
+      'Ask for repetition|اطلب الإعادة',
+      '',
+      'It is normal to ask: "Sorry, could you say that again?" or "Could you speak more slowly?"',
+      'من الطبيعي أن تسأل: \u2066"Sorry, could you say that again?"\u2069 أو \u2066"Could you speak more slowly?"\u2069',
+      'Could you say that again?',
+      'هل يمكنك إعادة ذلك؟',
+      'Could you say that again?',
+    ),
+    Letter(
+      'Short sentences|جمل قصيرة',
+      '',
+      'Use short, clear sentences. Say one idea, then pause. Clear is better than fancy.',
+      'استخدم جملاً قصيرة وواضحة. قل فكرة واحدة ثم توقف. الوضوح أفضل من التعقيد.',
+      'I work in sales.',
+      'أعمل في المبيعات.',
+      'I work in sales.',
+    ),
+    Letter(
+      'Link your ideas|اربط أفكارك',
+      '',
+      'Use first, then, after that, finally to organise a story: "First I woke up, then I had breakfast."',
+      'استخدم \u2066first\u2069 و\u2066then\u2069 و\u2066after that\u2069 و\u2066finally\u2069 لتنظيم القصة: \u2066"First I woke up, then I had breakfast."\u2069',
+      'First, then, finally',
+      'أولاً ثم أخيراً',
+      'First, then, finally',
+    ),
+    Letter(
+      'Practise aloud|تدرّب بصوت عالٍ',
+      '',
+      'Read each script aloud three times. Then say it without looking. Record yourself and listen.',
+      'اقرأ كل نص بصوت عالٍ ثلاث مرات ثم قله دون النظر. سجّل نفسك واستمع.',
+      'Say it three times.',
+      'قلها ثلاث مرات.',
+      'Say it three times.',
+    ),
+  ],
+  [
+    Lesson(
+      'Introducing yourself',
+      'التعريف بنفسك',
+      [
+        'Name: "My name is ..." or "I am ...".',
+        'Origin: "I am from Egypt." Job: "I am a teacher." Study: "I study engineering."',
+        'End with a question: "And you?" to keep the conversation going.',
+      ],
+      [
+        'الاسم: \u2066"My name is ..."\u2069 أو \u2066"I am ..."\u2069.',
+        'الأصل: \u2066"I am from Egypt."\u2069 المهنة: \u2066"I am a teacher."\u2069 الدراسة: \u2066"I study engineering."\u2069',
+        'أنهِ بسؤال: \u2066"And you?"\u2069 لتستمر المحادثة.',
+      ],
+      [
+        ['Nice to meet you.', 'تشرفت بمعرفتك.', 'Nice to meet you.'],
+        ['I live in Istanbul.', 'أسكن في إسطنبول.', 'I live in Istanbul.'],
+      ],
+    ),
+    Lesson(
+      'Phone calls',
+      'المكالمات الهاتفية',
+      [
+        'Start: "Hello, this is Ali. Could I speak to Sara, please?"',
+        'Not clear? "Sorry, the line is bad. Could you repeat that?"',
+        'Finish: "Thank you for your help. Goodbye."',
+      ],
+      [
+        'ابدأ: \u2066"Hello, this is Ali. Could I speak to Sara, please?"\u2069',
+        'لم تفهم؟ \u2066"Sorry, the line is bad. Could you repeat that?"\u2069',
+        'أنهِ: \u2066"Thank you for your help. Goodbye."\u2069',
+      ],
+      [
+        [
+          'I am calling about the job.',
+          'أتصل بخصوص الوظيفة.',
+          'I am calling about the job.',
+        ],
+        [
+          'Can I leave a message?',
+          'هل يمكنني ترك رسالة؟',
+          'Can I leave a message?',
+        ],
+      ],
+    ),
+    Lesson(
+      'Job interview answers',
+      'أجوبة مقابلة العمل',
+      [
+        '"Tell me about yourself": present, past, future. "I am an engineer with five years of experience. I want to grow in this field."',
+        'Strengths: give one skill and one example: "I am organised. I managed a team of four."',
+        'Weakness: say what you are improving: "I am learning to delegate."',
+      ],
+      [
+        '\u2066"Tell me about yourself"\u2069: الحاضر ثم الماضي ثم المستقبل.',
+        'نقاط القوة: مهارة واحدة ومثال: \u2066"I am organised. I managed a team of four."\u2069',
+        'نقطة الضعف: قل ما تحسّنه: \u2066"I am learning to delegate."\u2069',
+      ],
+      [
+        [
+          'Why do you want this job?',
+          'لماذا تريد هذه الوظيفة؟',
+          'Why do you want this job?',
+        ],
+        [
+          'I enjoy solving problems.',
+          'أستمتع بحل المشكلات.',
+          'I enjoy solving problems.',
+        ],
+      ],
+    ),
+    Lesson(
+      'Asking for help and directions',
+      'طلب المساعدة والاتجاهات',
+      [
+        '"Excuse me, could you tell me how to get to the station?"',
+        'Understand answers: straight on, turn left, turn right, next to, opposite.',
+        'Check: "So I go straight and turn left. Is that right?"',
+      ],
+      [
+        '"Excuse me, could you tell me how to get to the station?"',
+        'افهم الإجابات: \u2066straight on\u2069 و\u2066turn left\u2069 و\u2066turn right\u2069 و\u2066next to\u2069 و\u2066opposite.\u2069',
+        'تحقق: \u2066"So I go straight and turn left. Is that right?"\u2069',
+      ],
+      [
+        ['Is it far from here?', 'هل هو بعيد من هنا؟', 'Is it far from here?'],
+        [
+          'Thank you, that is very helpful.',
+          'شكراً، هذا مفيد جداً.',
+          'Thank you, that is very helpful.',
+        ],
+      ],
+    ),
+  ],
+  [
+    Dialog('Script: meeting a colleague', 'نص: لقاء زميل', [
+      [
+        'Hi, I am Ali. I just started in the sales team.',
+        'مرحباً، أنا علي. بدأت للتو في فريق المبيعات.',
+        'Hi, I am Ali. I just started in the sales team.',
+      ],
+      [
+        'Nice to meet you, Ali. I am Sara from marketing.',
+        'تشرفت يا علي. أنا سارة من التسويق.',
+        'Nice to meet you, Ali. I am Sara from marketing.',
+      ],
+      [
+        'How long have you been here?',
+        'منذ متى وأنت هنا؟',
+        'How long have you been here?',
+      ],
+      [
+        'About two years. Let me know if you need help.',
+        'نحو سنتين. أخبرني إن احتجت مساعدة.',
+        'About two years. Let me know if you need help.',
+      ],
+    ]),
+    Dialog('Script: ordering in a restaurant', 'نص: الطلب في مطعم', [
+      [
+        'Hello, could we have a table for two, please?',
+        'مرحباً، هل يمكن طاولة لشخصين من فضلك؟',
+        'Hello, could we have a table for two, please?',
+      ],
+      [
+        'Of course. Here is the menu.',
+        'بالطبع. تفضلا القائمة.',
+        'Of course. Here is the menu.',
+      ],
+      [
+        'I would like the chicken, and a glass of water.',
+        'أودّ الدجاج وكأس ماء.',
+        'I would like the chicken, and a glass of water.',
+      ],
+      [
+        'Could we have the bill, please?',
+        'هل يمكن الحساب من فضلك؟',
+        'Could we have the bill, please?',
+      ],
+    ]),
+    Dialog('Script: phone call about an appointment', 'نص: مكالمة عن موعد', [
+      [
+        'Good morning, I would like to make an appointment.',
+        'صباح الخير، أودّ حجز موعد.',
+        'Good morning, I would like to make an appointment.',
+      ],
+      [
+        'Certainly. Which day suits you?',
+        'بالتأكيد. أي يوم يناسبك؟',
+        'Certainly. Which day suits you?',
+      ],
+      [
+        'Would Thursday at ten be possible?',
+        'هل يمكن يوم الخميس في العاشرة؟',
+        'Would Thursday at ten be possible?',
+      ],
+      [
+        'Yes, that is fine. Can I have your name, please?',
+        'نعم مناسب. هل يمكن اسمك من فضلك؟',
+        'Yes, that is fine. Can I have your name, please?',
+      ],
+    ]),
+    Dialog('Script: job interview', 'نص: مقابلة عمل', [
+      [
+        'Tell me a little about yourself.',
+        'حدثني قليلاً عن نفسك.',
+        'Tell me a little about yourself.',
+      ],
+      [
+        'I am an accountant with four years of experience in a small firm.',
+        'أنا محاسب بخبرة أربع سنوات في شركة صغيرة.',
+        'I am an accountant with four years of experience in a small firm.',
+      ],
+      [
+        'Why are you leaving your current job?',
+        'لماذا تترك عملك الحالي؟',
+        'Why are you leaving your current job?',
+      ],
+      [
+        'I want more responsibility and a chance to learn.',
+        'أريد مسؤولية أكبر وفرصة للتعلم.',
+        'I want more responsibility and a chance to learn.',
+      ],
+    ]),
+    Dialog('Script: at the airport', 'نص: في المطار', [
+      [
+        'Good evening, may I see your passport, please?',
+        'مساء الخير، هل يمكنني رؤية جواز سفرك؟',
+        'Good evening, may I see your passport, please?',
+      ],
+      [
+        'Here you are. I am travelling to Cairo.',
+        'تفضل. أنا مسافر إلى القاهرة.',
+        'Here you are. I am travelling to Cairo.',
+      ],
+      [
+        'Do you have any bags to check in?',
+        'هل لديك حقائب للشحن؟',
+        'Do you have any bags to check in?',
+      ],
+      ['Just one suitcase.', 'حقيبة واحدة فقط.', 'Just one suitcase.'],
+    ]),
+    Dialog('Script: complaining politely', 'نص: شكوى مهذبة', [
+      [
+        'Excuse me, there is a problem with my order.',
+        'عفواً، هناك مشكلة في طلبي.',
+        'Excuse me, there is a problem with my order.',
+      ],
+      [
+        'I am sorry to hear that. What is wrong?',
+        'آسف لسماع ذلك. ما المشكلة؟',
+        'I am sorry to hear that. What is wrong?',
+      ],
+      [
+        'I ordered a salad, but I got soup.',
+        'طلبت سلطة لكنني استلمت حساء.',
+        'I ordered a salad, but I got soup.',
+      ],
+      [
+        'I will change it right away.',
+        'سأغيّره فوراً.',
+        'I will change it right away.',
+      ],
+    ]),
+  ],
+  [
+    Word('Could you help me?', 'هل يمكنك مساعدتي؟', 'ask for help', 'script'),
+    Word(
+      'Could you repeat that?',
+      'هل يمكنك إعادة ذلك؟',
+      'ask to repeat',
+      'script',
+    ),
+    Word(
+      'Could you speak more slowly?',
+      'هل يمكنك التكلم ببطء أكثر؟',
+      'ask for slow speech',
+      'script',
+    ),
+    Word(
+      'I do not understand.',
+      'لا أفهم.',
+      'say you do not understand',
+      'script',
+    ),
+    Word('What does this mean?', 'ماذا يعني هذا؟', 'ask a meaning', 'script'),
+    Word(
+      'How do you say it in English?',
+      'كيف تقولها بالإنجليزية؟',
+      'ask for English',
+      'script',
+    ),
+    Word('Nice to meet you.', 'تشرفت بمعرفتك.', 'meeting someone', 'script'),
+    Word('How are you doing?', 'كيف حالك؟', 'casual greeting', 'script'),
+    Word('I am from Egypt.', 'أنا من مصر.', 'say where you are from', 'script'),
+    Word('I work as a teacher.', 'أعمل معلماً.', 'say your job', 'script'),
+    Word('I would like a coffee.', 'أودّ قهوة.', 'order a drink', 'script'),
+    Word(
+      'Could I have the bill?',
+      'هل يمكن الحساب؟',
+      'ask for the bill',
+      'script',
+    ),
+    Word('How much is this?', 'بكم هذا؟', 'ask a price', 'script'),
+    Word(
+      'Is there a discount?',
+      'هل هناك خصم؟',
+      'ask for a discount',
+      'script',
+    ),
+    Word(
+      'Where is the bathroom?',
+      'أين الحمام؟',
+      'ask for the bathroom',
+      'script',
+    ),
+    Word(
+      'How do I get to the station?',
+      'كيف أصل إلى المحطة؟',
+      'ask directions',
+      'script',
+    ),
+    Word('Is it far?', 'هل هو بعيد؟', 'ask distance', 'script'),
+    Word('I have a reservation.', 'لدي حجز.', 'check in', 'script'),
+    Word(
+      'I would like to make an appointment.',
+      'أودّ حجز موعد.',
+      'book an appointment',
+      'script',
+    ),
+    Word(
+      'Could we meet on Monday?',
+      'هل يمكن أن نلتقي يوم الاثنين؟',
+      'suggest a day',
+      'script',
+    ),
+    Word(
+      'I am sorry I am late.',
+      'آسف لتأخري.',
+      'apologise for being late',
+      'script',
+    ),
+    Word('Thank you for your time.', 'شكراً لوقتك.', 'end a meeting', 'script'),
+    Word('I agree with you.', 'أتفق معك.', 'agree', 'script'),
+    Word(
+      'I am not sure about that.',
+      'لست متأكداً من ذلك.',
+      'show doubt',
+      'script',
+    ),
+    Word('In my opinion...', 'في رأيي...', 'give an opinion', 'script'),
+    Word('Let me think about it.', 'دعني أفكر في الأمر.', 'buy time', 'script'),
+    Word('I am looking for a job.', 'أبحث عن وظيفة.', 'job search', 'script'),
+    Word(
+      'I have five years of experience.',
+      'لدي خمس سنوات خبرة.',
+      'talk about experience',
+      'script',
+    ),
+    Word(
+      'Could you send me an email?',
+      'هل يمكنك إرسال بريد لي؟',
+      'ask for an email',
+      'script',
+    ),
+    Word('Have a nice day.', 'أتمنى لك يوماً سعيداً.', 'say goodbye', 'script'),
+  ],
+  [
+    Gq(
+      'Polite request: ___ you help me, please?',
+      '___ you help me, please?',
+      ['Could', 'Do', 'Are', 'Did'],
+      0,
+      'Could you is polite.',
+      '\u2066Could you\u2069 صيغة مهذبة.',
+    ),
+    Gq(
+      'Introduce yourself: My name ___ Ali.',
+      'My name ___ Ali.',
+      ['be', 'is', 'are', 'am'],
+      1,
+      'My name is.',
+      'My name is.',
+    ),
+    Gq(
+      'Origin: I am ___ Egypt.',
+      'I am ___ Egypt.',
+      ['in', 'on', 'from', 'at'],
+      2,
+      'From shows origin.',
+      '\u2066from\u2069 للأصل.',
+    ),
+    Gq(
+      'Job: I ___ a teacher.',
+      'I ___ a teacher.',
+      ['is', 'have', 'do', 'am'],
+      3,
+      'I am + job.',
+      '\u2066I am\u2069 + مهنة.',
+    ),
+    Gq(
+      'Ask for repeat: Sorry, could you say ___ again?',
+      'Sorry, could you say ___ again?',
+      ['that', 'those', 'what', 'it\'s'],
+      0,
+      'Say that again.',
+      'say that again.',
+    ),
+    Gq(
+      'Phone: ___ I speak to Sara, please?',
+      '___ I speak to Sara, please?',
+      ['Must', 'Could', 'Should', 'Would be'],
+      1,
+      'Could I speak to...',
+      'Could I speak to...',
+    ),
+    Gq(
+      'Restaurant: I ___ like the chicken.',
+      'I ___ like the chicken.',
+      ['am', 'do', 'would', 'will'],
+      2,
+      'I would like is polite.',
+      '\u2066I would like\u2069 مهذبة.',
+    ),
+    Gq(
+      'Bill: Could we have the ___ , please?',
+      'Could we have the ___ , please?',
+      ['bell', 'bull', 'bail', 'bill'],
+      3,
+      'Bill means check.',
+      '\u2066bill\u2069 تعني الحساب.',
+    ),
+    Gq(
+      'Directions: ___ I get to the station?',
+      '___ I get to the station?',
+      ['How do', 'What do', 'Who do', 'When am'],
+      0,
+      'How do I get to...',
+      'How do I get to...',
+    ),
+    Gq(
+      'Appointment: I would like to ___ an appointment.',
+      'I would like to ___ an appointment.',
+      ['go', 'make', 'do', 'take'],
+      1,
+      'Make an appointment.',
+      'make an appointment.',
+    ),
+    Gq(
+      'Late: I am ___ I am late.',
+      'I am ___ I am late.',
+      ['fine', 'glad', 'sorry', 'happy'],
+      2,
+      'Say sorry for being late.',
+      '\u2066sorry\u2069 للاعتذار عن التأخر.',
+    ),
+    Gq(
+      'Opinion: In my ___, it is a good idea.',
+      'In my ___, it is a good idea.',
+      ['think', 'mind opinion', 'view think', 'opinion'],
+      3,
+      'In my opinion.',
+      'in my opinion.',
+    ),
+    Gq(
+      'Agree: I ___ with you.',
+      'I ___ with you.',
+      ['agree', 'accept', 'same', 'yes'],
+      0,
+      'I agree with you.',
+      'I agree with you.',
+    ),
+    Gq(
+      'Doubt: I am not ___ about that.',
+      'I am not ___ about that.',
+      ['right is', 'sure', 'certain it', 'yes'],
+      1,
+      'Not sure about.',
+      'not sure about.',
+    ),
+    Gq(
+      'Experience: I have five years of ___ .',
+      'I have five years of ___ .',
+      ['experienced', 'expert', 'experience', 'experiences'],
+      2,
+      'Experience is uncountable.',
+      '\u2066experience\u2069 غير معدود.',
+    ),
+    Gq(
+      'Thanks: Thank you ___ your time.',
+      'Thank you ___ your time.',
+      ['to', 'at', 'by', 'for'],
+      3,
+      'Thank you for.',
+      'thank you for.',
+    ),
+    Gq(
+      'Order: I would like a glass ___ water.',
+      'I would like a glass ___ water.',
+      ['of', 'from', 'in', 'with a'],
+      0,
+      'A glass of water.',
+      'a glass of water.',
+    ),
+    Gq(
+      'Price: ___ is this?',
+      '___ is this?',
+      ['How long time', 'How much', 'How many', 'What many'],
+      1,
+      'How much for price.',
+      '\u2066how much\u2069 للسعر.',
+    ),
+    Gq(
+      'Link ideas: First I woke up, ___ I had breakfast.',
+      'First I woke up, ___ I had breakfast.',
+      ['because', 'so that', 'then', 'but'],
+      2,
+      'Then shows order.',
+      '\u2066then\u2069 للترتيب.',
+    ),
+    Gq(
+      'Ending a call: Thank you for your help. ___ .',
+      'Thank you for your help. ___ .',
+      ['Welcome', 'Please', 'Sorry', 'Goodbye'],
+      3,
+      'Goodbye ends a call.',
+      '\u2066goodbye\u2069 لإنهاء المكالمة.',
+    ),
+  ],
+);
+
 const placement = Pack(
   'engp',
   'Placement check',
@@ -1420,7 +1971,7 @@ const placement = Pack(
   'Rough level guide by the author, not an official test.',
   [
     Letter(
-      '1',
+      'How to start|كيف تبدأ',
       '',
       'Answer without a dictionary or a translator. Choose the best answer; if you do not know, skip it. The check takes about 15 minutes.',
       'أجب دون قاموس أو مترجم. اختر أفضل إجابة وإن لم تعرف فتجاوز. يستغرق الفحص نحو 15 دقيقة.',
@@ -1429,16 +1980,16 @@ const placement = Pack(
       'How to start',
     ),
     Letter(
-      '2',
+      'Levels|المستويات',
       '',
       'Questions go from A1 (easy) to C1 (hard). Your score is a rough guide to where to study, not an official level.',
-      'تتدرج الأسئلة من A1 (سهل) إلى C1 (صعب). نتيجتك دليل تقريبي لما تدرسه وليست مستوى رسمياً.',
+      'تتدرج الأسئلة من \u2066A1\u2069 (سهل) إلى \u2066C1\u2069 (صعب). نتيجتك دليل تقريبي لما تدرسه وليست مستوى رسمياً.',
       'A1 to C1',
       'من A1 إلى C1',
       'Levels',
     ),
     Letter(
-      '3',
+      'Next steps|الخطوات التالية',
       '',
       'Read the explanation after each answer. Then repeat the check in a few weeks to see progress.',
       'اقرأ الشرح بعد كل إجابة. ثم أعد الفحص بعد أسابيع لترى التقدم.',
@@ -1458,9 +2009,9 @@ const placement = Pack(
         'This is a rough guide made by the author, not a test from any exam body.',
       ],
       [
-        'معظم الإجابات صحيحة في الأسئلة 1 إلى 6: ابدأ بحزمة A1 في هذا التطبيق (الأصوات والدروس الأساسية و125 كلمة).',
-        'صحيحة في 7 إلى 14: أنت غالباً قرابة A2 إلى B1. راجع الأزمنة الأساسية ثم جرّب حزمة B1 إلى C1.',
-        'صحيحة في 15 إلى 20: أنت غالباً قرابة B1 إلى C1. استخدم حزمة B1 إلى C1 للتدرب على نمط الاختبارات.',
+        'معظم الإجابات صحيحة في الأسئلة 1 إلى 6: ابدأ بحزمة \u2066A1\u2069 في هذا التطبيق (الأصوات والدروس الأساسية و125 كلمة).',
+        'صحيحة في 7 إلى 14: أنت غالباً قرابة \u2066A2\u2069 إلى \u2066B1.\u2069 راجع الأزمنة الأساسية ثم جرّب حزمة \u2066B1\u2069 إلى \u2066C1.\u2069',
+        'صحيحة في 15 إلى 20: أنت غالباً قرابة \u2066B1\u2069 إلى \u2066C1.\u2069 استخدم حزمة \u2066B1\u2069 إلى \u2066C1\u2069 للتدرب على نمط الاختبارات.',
         'هذا دليل تقريبي وضعه المؤلف وليس اختباراً من أي جهة.',
       ],
       [
@@ -1498,7 +2049,7 @@ const placement = Pack(
       ['is', 'am', 'are', 'be'],
       0,
       'A1: verb to be.',
-      'A1: فعل الكينونة.',
+      '\u2066A1\u2069: فعل الكينونة.',
     ),
     Gq(
       'Placement 2 (A1): I ___ two brothers.',
@@ -1514,7 +2065,7 @@ const placement = Pack(
       ['When', 'What colour', 'Where', 'Who'],
       2,
       'A1: where for places.',
-      'A1: where للأماكن.',
+      '\u2066A1\u2069: \u2066where\u2069 للأماكن.',
     ),
     Gq(
       'Placement 4 (A1): They ___ football on Sundays.',
@@ -1522,7 +2073,7 @@ const placement = Pack(
       ['plays', 'playing', 'is play', 'play'],
       3,
       'A1: present simple, plural.',
-      'A1: مضارع بسيط للجمع.',
+      '\u2066A1\u2069: مضارع بسيط للجمع.',
     ),
     Gq(
       'Placement 5 (A1): There ___ three books on the table.',
@@ -1538,7 +2089,7 @@ const placement = Pack(
       ['gone', 'goes', 'go', 'going'],
       1,
       'A1: third person -es.',
-      'A1: الشخص الثالث.',
+      '\u2066A1\u2069: الشخص الثالث.',
     ),
     Gq(
       'Placement 7 (A2): Yesterday I ___ to the market.',
@@ -1546,7 +2097,7 @@ const placement = Pack(
       ['goed', 'going', 'went', 'go'],
       2,
       'A2: irregular past.',
-      'A2: ماضٍ شاذ.',
+      '\u2066A2\u2069: ماضٍ شاذ.',
     ),
     Gq(
       'Placement 8 (A2): I am ___ than my brother.',
@@ -1554,7 +2105,7 @@ const placement = Pack(
       ['more tall', 'tallest', 'most tall', 'taller'],
       3,
       'A2: comparative.',
-      'A2: صيغة المقارنة.',
+      '\u2066A2\u2069: صيغة المقارنة.',
     ),
     Gq(
       'Placement 9 (A2): We ___ dinner when the phone rang.',
@@ -1562,7 +2113,7 @@ const placement = Pack(
       ['were having', 'have', 'are having', 'had have'],
       0,
       'A2: past continuous.',
-      'A2: الماضي المستمر.',
+      '\u2066A2\u2069: الماضي المستمر.',
     ),
     Gq(
       'Placement 10 (A2): You ___ park here. It is not allowed.',
@@ -1570,7 +2121,7 @@ const placement = Pack(
       ['must to not', 'must not', 'do not must', 'not must'],
       1,
       'A2: prohibition.',
-      'A2: المنع.',
+      '\u2066A2\u2069: المنع.',
     ),
     Gq(
       'Placement 11 (A2): How ___ water do you drink?',
@@ -1578,7 +2129,7 @@ const placement = Pack(
       ['few', 'a number', 'much', 'many'],
       2,
       'A2: uncountable nouns.',
-      'A2: الأسماء غير المعدودة.',
+      '\u2066A2\u2069: الأسماء غير المعدودة.',
     ),
     Gq(
       'Placement 12 (B1): I have lived here ___ 2019.',
@@ -1586,7 +2137,7 @@ const placement = Pack(
       ['for', 'from', 'ago', 'since'],
       3,
       'B1: present perfect with since.',
-      'B1: المضارع التام مع since.',
+      '\u2066B1\u2069: المضارع التام مع \u2066since.\u2069',
     ),
     Gq(
       'Placement 13 (B1): If it rains, we ___ at home.',
@@ -1594,7 +2145,7 @@ const placement = Pack(
       ['will stay', 'would stayed', 'stay will', 'are stayed'],
       0,
       'B1: first conditional.',
-      'B1: الشرطية الأولى.',
+      '\u2066B1\u2069: الشرطية الأولى.',
     ),
     Gq(
       'Placement 14 (B1): The cake ___ by my mother.',
@@ -1602,7 +2153,7 @@ const placement = Pack(
       ['has making', 'was made', 'made', 'was make'],
       1,
       'B1: passive.',
-      'B1: المبني للمجهول.',
+      '\u2066B1\u2069: المبني للمجهول.',
     ),
     Gq(
       'Placement 15 (B1): He asked me where ___.',
@@ -1610,7 +2161,7 @@ const placement = Pack(
       ['do I live', 'lived I', 'I lived', 'did I live'],
       2,
       'B1: reported question.',
-      'B1: سؤال منقول.',
+      '\u2066B1\u2069: سؤال منقول.',
     ),
     Gq(
       'Placement 16 (B2): If I ___ you, I would apologise.',
@@ -1618,7 +2169,7 @@ const placement = Pack(
       ['am', 'will be', 'have been', 'were'],
       3,
       'B2: second conditional with were.',
-      'B2: الشرطية الثانية مع were.',
+      '\u2066B2\u2069: الشرطية الثانية مع \u2066were.\u2069',
     ),
     Gq(
       'Placement 17 (B2): She must ___ the news. She looks shocked.',
@@ -1626,7 +2177,7 @@ const placement = Pack(
       ['have heard', 'heard', 'to hear', 'be hear'],
       0,
       'B2: past deduction.',
-      'B2: استنتاج ماضٍ.',
+      '\u2066B2\u2069: استنتاج ماضٍ.',
     ),
     Gq(
       'Placement 18 (B2): ___ the heavy traffic, we arrived on time.',
@@ -1634,7 +2185,7 @@ const placement = Pack(
       ['Because', 'Despite', 'Although', 'However'],
       1,
       'B2: despite + noun.',
-      'B2: despite + اسم.',
+      '\u2066B2\u2069: \u2066despite\u2069 + اسم.',
     ),
     Gq(
       'Placement 19 (C1): Had I known, I ___ earlier.',
@@ -1642,7 +2193,7 @@ const placement = Pack(
       ['would leave it', 'had left', 'would have left', 'will leave'],
       2,
       'C1: inverted third conditional.',
-      'C1: شرطية ثالثة مقلوبة.',
+      '\u2066C1\u2069: شرطية ثالثة مقلوبة.',
     ),
     Gq(
       'Placement 20 (C1): Not only ___ late, but he also forgot the files.',
@@ -1650,7 +2201,7 @@ const placement = Pack(
       ['he arrived', 'he did arrive', 'arrived he', 'did he arrive'],
       3,
       'C1: inversion after not only.',
-      'C1: قلب بعد not only.',
+      '\u2066C1\u2069: قلب بعد \u2066not only.\u2069',
     ),
   ],
 );
