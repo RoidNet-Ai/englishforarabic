@@ -683,7 +683,7 @@ const english = Pack(
     ),
     Gq(
       '___ she work here?',
-      '___ she work here؟',
+      '___ she work here?',
       ['Are', 'Does', 'Do', 'Is'],
       1,
       'Does with she, and the verb has no -s.',
