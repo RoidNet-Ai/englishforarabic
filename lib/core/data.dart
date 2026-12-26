@@ -239,7 +239,7 @@ const english = Pack(
       [
         'العربية تحذف "يكون" في المضارع. أما الإنجليزية فتحتاجها: I am a student.',
         'I am, you are, he/she/it is, we are, they are. والاختصارات: I\'m وyou\'re وhe\'s.',
-        'النفي: أضف not. والسؤال: بدّل الترتيب: Are you ready?',
+        'النفي: أضف not. والسؤال: بدّل الترتيب: \u2066Are you ready?\u2069',
       ],
       [
         ['I am a student.', 'أنا طالب.', 'I am a student.'],
