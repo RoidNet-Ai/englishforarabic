@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/store.dart';
@@ -19,6 +20,7 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   late int tab = widget.initialTab;
+  DateTime? _lastBackPress;
   S get s => S(widget.store.locale);
   void refresh() => setState(() {});
 
@@ -34,7 +36,32 @@ class _HomePageState extends State<HomePage> {
     ];
     return Directionality(
       textDirection: s.rtl ? TextDirection.rtl : TextDirection.ltr,
-      child: Scaffold(
+      child: PopScope(
+        canPop: false,
+        onPopInvokedWithResult: (didPop, result) {
+          if (didPop) return;
+          if (tab != 0) {
+            setState(() => tab = 0);
+            return;
+          }
+          // Double-press back to exit on home (RoidNet standard, all apps).
+          final now = DateTime.now();
+          if (_lastBackPress == null ||
+              now.difference(_lastBackPress!) > const Duration(seconds: 2)) {
+            _lastBackPress = now;
+            ScaffoldMessenger.of(context)
+              ..clearSnackBars()
+              ..showSnackBar(
+                SnackBar(
+                  content: Text(s.t('press_back_again')),
+                  duration: const Duration(seconds: 2),
+                ),
+              );
+          } else {
+            SystemNavigator.pop();
+          }
+        },
+        child: Scaffold(
         appBar: AppBar(title: Text(s.t('app_name'))),
         body: SafeArea(child: pages[tab]),
         bottomNavigationBar: NavigationBar(
@@ -64,6 +91,7 @@ class _HomePageState extends State<HomePage> {
           ],
         ),
       ),
+        ),
     );
   }
 }

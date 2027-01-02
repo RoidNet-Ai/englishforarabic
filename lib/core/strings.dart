@@ -19,6 +19,7 @@ class S {
 
   static const _en = {
     'app_name': 'English for Arabic Speakers',
+    'press_back_again': 'Press back again to exit',
     'tab_learn': 'Learn',
     'tab_practice': 'Practice',
     'tab_stats': 'Progress',
@@ -90,6 +91,7 @@ class S {
 
   static const _ar = {
     'app_name': 'English for Arabic Speakers',
+    'press_back_again': 'اضغط مرة ثانية للخروج',
     'tab_learn': 'تعلّم',
     'tab_practice': 'تدريب',
     'tab_stats': 'التقدم',
